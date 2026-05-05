@@ -1,0 +1,449 @@
+*{
+box-sizing:border-box;
+}
+
+/* BASE */
+
+body{
+margin:0;
+font-family:"Segoe UI";
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 60px;
+
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(255,255,255,0.08);
+
+z-index:1000;
+
+}
+
+
+/* LOGO */
+
+.logo{
+
+font-size:22px;
+font-weight:700;
+
+letter-spacing:1px;
+
+color:#36ffe2;
+
+text-shadow:0 0 8px rgba(0,255,195,0.5);
+
+}
+
+
+/* NAV LINKS */
+
+.nav-links{
+
+display:flex;
+align-items:center;
+gap:35px;
+
+}
+
+
+/* NAV ITEMS */
+
+.nav-links a{
+
+position:relative;
+
+text-decoration:none;
+color:#cfcfcf;
+
+font-size:16px;
+font-weight:500;
+
+padding:6px 4px;
+
+transition:0.3s;
+
+}
+
+
+/* HOVER COLOR */
+
+.nav-links a:hover{
+
+color:#36ffe2;
+
+}
+
+
+/* UNDERLINE ANIMATION */
+
+.nav-links a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+bottom:-4px;
+
+width:0%;
+height:2px;
+
+background:#36ffe2;
+
+transition:0.35s;
+
+}
+
+.nav-links a:hover::after{
+
+width:100%;
+
+}
+
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+position:relative;
+
+background:
+linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.95)),
+url("/bg_img/bg1.jpeg") center/cover;
+
+}
+
+
+/* WAVE */
+
+#waveCanvas{
+
+position:absolute;
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+opacity:0.4;
+
+}
+
+
+/* HERO CONTENT */
+
+.hero-content{
+
+position:relative;
+z-index:2;
+
+max-width:700px;
+
+}
+
+
+/* TITLE */
+
+.title{
+
+font-size:60px;
+
+color:#5fffe5;
+
+font-weight:600;
+
+text-shadow:
+0 0 10px #00ffc3,
+0 0 30px rgba(0,255,195,0.6);
+
+}
+
+
+/* QUOTE */
+
+.quote{
+
+margin-top:20px;
+
+font-size:18px;
+
+color:#bbb;
+
+font-style:italic;
+
+line-height:1.6;
+
+}
+
+
+/* BUTTON */
+
+.start-btn{
+
+display:inline-block;
+
+margin-top:35px;
+
+padding:16px 40px;
+
+border-radius:40px;
+
+background:linear-gradient(135deg,#00ffc3,#00bfa6);
+
+color:black;
+
+font-weight:bold;
+
+text-decoration:none;
+
+transition:0.3s;
+
+}
+
+.start-btn:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 10px 30px rgba(0,255,195,0.5);
+
+}
+
+
+/* FEATURES */
+
+.features{
+
+padding:120px 40px;
+
+text-align:center;
+
+}
+
+.features h2{
+
+color:#36ffe2;
+
+font-size:36px;
+
+margin-bottom:50px;
+
+}
+
+
+.feature-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:40px;
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+
+.card{
+
+background:#111;
+
+padding:30px;
+
+border-radius:12px;
+
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 10px 30px rgba(0,255,195,0.3);
+
+}
+
+.card h3{
+
+color:#36ffe2;
+
+margin-bottom:10px;
+
+}
+
+.card p{
+
+color:#aaa;
+
+line-height:1.5;
+
+}
+
+#visualizer{
+
+position:absolute;
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+opacity:0.25;
+
+}
+.transmit-btn{
+
+margin-top:15px;
+padding:12px 28px;
+
+border-radius:30px;
+
+background:#111;
+border:1px solid #36ffe2;
+
+color:#36ffe2;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+.transmit-btn:hover{
+
+background:#36ffe2;
+color:black;
+
+box-shadow:0 0 18px rgba(0,255,195,0.6);
+
+}
+
+.transmit-status{
+
+margin-top:18px;
+
+font-size:17px;
+
+color:#36ffe2;
+
+opacity:0;
+
+transition:0.4s;
+
+}
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#111;
+}
+
+.nav-links a{
+color:#ccc;
+margin-left:25px;
+text-decoration:none;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#00ffc3;
+}
+/* FOOTER */
+
+.footer{
+
+background:#111;
+margin-top:80px;
+padding-top:40px;
+
+}
+
+.footer-container{
+
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+
+max-width:1100px;
+margin:auto;
+
+padding:20px;
+
+}
+
+.footer-section{
+
+width:280px;
+margin-bottom:25px;
+
+}
+
+.footer-section h3{
+
+color:#36ffe2;
+margin-bottom:12px;
+
+}
+
+.footer-section p{
+
+color:#aaa;
+line-height:1.5;
+
+}
+
+.footer-section a{
+
+display:block;
+color:#ccc;
+text-decoration:none;
+margin-bottom:6px;
+transition:.3s;
+
+}
+
+.footer-section a:hover{
+
+color:#36ffe2;
+
+}
+
+.footer-bottom{
+
+border-top:1px solid #222;
+padding:15px;
+text-align:center;
+color:#777;
+font-size:14px;
+
+}

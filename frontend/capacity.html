@@ -1,0 +1,210 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payload Capacity Analysis</title>
+<link rel="stylesheet" href="capacity.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">AudioSteg</div>
+
+<div class="nav-links">
+<a href="home.html">Home</a>
+<a href="analysis.html">Analysis</a>
+<a href="index.html">Embed</a>
+<a href="about.html">About</a>
+</div>
+</nav>
+
+<h2 class="title">Audio Steganography Payload Capacity Analysis</h2>
+<p class="subtitle">Evaluate embedding capacity and payload distribution</p>
+
+
+<div class="upload-section">
+
+<div class="upload-box">
+<label>Upload Carrier Audio (.wav)</label>
+<input type="file" id="audioUpload" accept=".wav">
+</div>
+
+<div class="upload-box">
+<label>Upload Secret Image (optional)</label>
+<input type="file" id="imageUpload">
+</div>
+
+</div>
+
+
+<div class="wave-container">
+<canvas id="waveCanvas"></canvas>
+</div>
+
+
+<div class="capacity-container">
+
+<div class="capacity-row">
+<span>Audio Capacity</span>
+<div class="bar"><div class="fill audioBar"></div></div>
+</div>
+
+<div class="capacity-row">
+<span>Image Used</span>
+<div class="bar"><div class="fill imageBar"></div></div>
+</div>
+
+<div class="capacity-row">
+<span>Text Available</span>
+<div class="bar"><div class="fill textBar"></div></div>
+</div>
+
+</div>
+
+
+<div class="metrics">
+
+<div class="metric-card">
+<h3>Audio Samples</h3>
+<p id="sampleCount">-</p>
+</div>
+
+<div class="metric-card">
+<h3>Total Capacity</h3>
+<p id="totalBits">-</p>
+</div>
+
+<div class="metric-card">
+<h3>Image Payload</h3>
+<p id="imageBits">-</p>
+</div>
+
+<div class="metric-card">
+<h3>Remaining Text capacity</h3>
+<p id="textCapacity">-</p>
+</div>
+
+</div>
+
+<p class="alert" id="capacityAlert"></p>
+
+<script src="capacity.js"></script>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Payload Capacity Analysis</title>
+<link rel="stylesheet" href="capacity.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">AudioSteg</div>
+
+<div class="nav-links">
+<!-- <a href="home.html">Home</a>
+<a href="analysis.html">Analysis</a>
+<a href="index.html">Embed</a>
+<a href="about.html">About</a> -->
+<a href="home.html">Home</a>
+<a href="index.html">Embed</a>
+<a href="analysis.html">Analysis</a>
+<a href="about.html">About</a>
+<a href="capacity.html">Capacity</a>
+
+</div>
+</nav>
+
+<h2 class="title">Audio Steganography Payload Capacity Analysis</h2>
+<p class="subtitle">Evaluate embedding capacity and payload distribution</p>
+
+
+<div class="upload-section">
+
+<div class="upload-box">
+<label>Upload Carrier Audio (.wav)</label>
+<input type="file" id="audioUpload" accept=".wav">
+</div>
+
+<div class="upload-box">
+<label>Upload Secret Image (optional)</label>
+<input type="file" id="imageUpload">
+</div>
+
+</div>
+
+
+<div class="wave-container">
+
+  <canvas id="waveCanvas"></canvas>
+
+  <div class="calc-live" id="calcBox"></div>
+
+  <textarea id="textInput" placeholder="Enter secret message..."></textarea>
+
+  <div class="final-box" id="finalBox"></div>
+
+</div>
+
+
+<div class="capacity-container">
+
+<div class="capacity-row">
+<span>Audio Capacity</span>
+<div class="bar"><div class="fill audioBar"></div></div>
+</div>
+
+<div class="capacity-row">
+<span>Image Used</span>
+<div class="bar"><div class="fill imageBar"></div></div>
+</div>
+
+<div class="capacity-row">
+<span>Text Available</span>
+<div class="bar"><div class="fill textBar"></div></div>
+</div>
+
+</div>
+
+
+<div class="metrics">
+
+<div class="metric-card">
+<h3>Audio Samples</h3>
+<p id="sampleCount">-</p>
+</div>
+
+<div class="metric-card">
+<h3>Total Capacity</h3>
+<p id="totalBits">-</p>
+</div>
+
+<div class="metric-card">
+<h3>Image Payload</h3>
+<p id="imageBits">-</p>
+</div>
+
+<div class="metric-card">
+<h3>Remaining Text Capacity</h3>
+<p id="textCapacity">-</p>
+</div>
+
+
+<!-- <div class="metric-card" id="finalBox">
+<h3>After Embedding</h3>
+<p>-</p>
+</div> -->
+
+</div>
+
+<p class="alert" id="capacityAlert"></p>
+
+<script src="capacity.js"></script>
+
+</body>
+</html>

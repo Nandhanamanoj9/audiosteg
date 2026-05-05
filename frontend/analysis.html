@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Audio Analysis</title>
+<link rel="stylesheet" href="analysis.css">
+</head>
+
+<body>
+    <nav class="navbar">
+
+<div class="logo">
+AudioSteg
+</div>
+
+<div class="nav-links">
+<a href="home.html">Home</a>
+<a href="index.html">Embed</a>
+<a href="analysis.html">Analysis</a>
+<a href="capacity.html">Capacity</a>
+<a href="about.html">About</a>
+
+</div>
+
+</nav>
+
+<h2>Steganography Audio Analysis</h2>
+
+<!-- <div class="upload-section">
+
+<label>Upload Original Audio (.wav)</label>
+<input type="file" id="originalUpload" accept=".wav">
+
+<label>Upload Stego Audio (.wav)</label>
+<input type="file" id="stegoUpload" accept=".wav">
+
+</div> -->
+<div class="upload-section">
+
+<div class="upload-box">
+<label>Upload Original Audio</label>
+<input type="file" id="originalUpload" accept=".wav">
+</div>
+
+<div class="upload-box">
+<label>Upload Stego Audio</label>
+<input type="file" id="stegoUpload" accept=".wav">
+</div>
+
+</div>
+
+
+<div class="audio-section">
+
+<div class="audio-box">
+<p>Original Carrier Audio</p>
+<audio id="originalAudio" controls></audio>
+</div>
+
+<div class="audio-box">
+<p>Stego Audio</p>
+<audio id="stegoAudio" controls></audio>
+</div>
+
+</div>
+
+
+<div class="analysis-section">
+
+<h3>Waveform Comparison</h3>
+
+<canvas id="originalWave"></canvas>
+<p>Original Audio Signal</p>
+
+<canvas id="stegoWave"></canvas>
+<p>Stego Audio Signal</p>
+
+<!-- <canvas id="diffWave"></canvas> -->
+<!-- <p>Difference Signal</p> -->
+<div class="metrics-box">
+
+<h3>Audio Quality Metrics</h3>
+
+<p>MSE : <span id="mseValue">-</span></p>
+<p>PSNR : <span id="psnrValue">-</span> dB</p>
+<p id="analysisText"></p>
+
+</div>
+
+</div>
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-section">
+<h3>AudioSteg</h3>
+<p>
+Secure audio steganography transmitter designed to hide
+confidential information inside audio signals while
+maintaining signal quality and imperceptibility.
+</p>
+</div>
+
+<div class="footer-section">
+<h3>Navigation</h3>
+<a href="home.html">Home</a>
+<a href="index.html">Embed</a>
+<a href="analysis.html">Analysis</a>
+<a href="about.html">About</a>
+</div>
+
+<div class="footer-section">
+<h3>Contact</h3>
+
+<p>
+<a href="mailto:nandhanamanoj2008@gmail.com">
+📧 nandhanamanoj2008@gmail.com
+</a>
+</p>
+
+<p>
+<a href="tel:8848087420">
+📞 8848087420
+</a>
+</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 Audio Steganography Project
+
+</div>
+
+</footer>
+<script src="analysis.js"></script>
+
+</body>
+</html>

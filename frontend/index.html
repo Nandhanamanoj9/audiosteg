@@ -1,0 +1,100 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Audio Steganography</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <h2>Hide Image inside Audio</h2>
+
+  <form id="form">
+    <input type="file" name="audio" accept=".wav" required>
+    <input type="file" name="image" accept=".png,.jpg" required>
+    <input type="text" name="key" placeholder="Secret Key" required>
+    <button type="submit">Embed & Download</button>
+  </form>
+
+  <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Audio Steganography</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+
+<div class="logo">
+AudioSteg
+</div>
+
+<div class="nav-links">
+<!-- <a href="home.html">Home</a>
+<a href="index.html">Embed</a>
+<a href="analysis.html">Analysis</a>
+<a href="about.html">About</a> -->
+<a href="home.html">Home</a>
+<a href="index.html">Embed</a>
+<a href="analysis.html">Analysis</a>
+<a href="capacity.html">Capacity</a>
+<a href="about.html">About</a>
+
+</div>
+
+</nav>
+
+<div class="overlay"></div>
+
+<div class="box">
+  <h2>Audio Steganography</h2>
+  <p class="subtitle">Hide an image securely inside an audio file</p>
+
+  
+  <form id="form">
+
+<label>Audio File (.wav)</label>
+<input type="file" name="audio" accept=".wav" required>
+
+<label>Secret Image (optional)</label>
+<!-- <input type="file" name="image" accept=".png,.jpg"> -->
+ <input type="file" name="image" accept="image/png, image/jpeg">
+
+<label>Secret Text Message (optional)</label>
+<textarea name="text" placeholder="Enter hidden text"></textarea>
+
+
+<label>Secret Key</label>
+<input type="text" id="secretKey" name="key" placeholder="Enter secret key" required>
+
+<div class="key-strength">
+  <div id="strengthBar"></div>
+</div>
+
+<p id="strengthText"></p>
+
+<button type="submit">Embed & Download</button>
+
+<div class="loader-bar">
+  <div class="loader-progress" id="loader"></div>
+</div>
+
+</form>
+
+  <p id="status"></p>
+
+  
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

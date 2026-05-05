@@ -1,0 +1,332 @@
+/* body{
+background:#000;
+color:white;
+font-family:"Segoe UI";
+text-align:center;
+padding-top:90px;
+} */
+body{
+  background:#000;
+  color:white;
+  font-family:"Segoe UI";
+  text-align:center;
+
+  padding-top:110px;  /* 🔥 increase this */
+}
+
+/* NAVBAR */
+
+/* .navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:#111;
+} */
+
+/* .logo{
+font-size:22px;
+font-weight:bold;
+color:#36ffe2;
+}
+
+.nav-links{
+display:flex;
+gap:35px;
+}
+
+.nav-links a{
+color:#ccc;
+text-decoration:none;
+position:relative;
+font-size:16px;
+}
+
+.nav-links a:hover{
+color:#36ffe2;
+}
+
+.nav-links a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-4px;
+width:0%;
+height:2px;
+background:#36ffe2;
+transition:.35s;
+}
+
+.nav-links a:hover::after{
+width:100%;
+} */
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:18px 60px;
+
+  background:rgba(10,10,10,0.85);
+  backdrop-filter:blur(10px);
+
+  border-bottom:1px solid rgba(255,255,255,0.08);
+
+  z-index:1000;
+}
+
+/* LOGO */
+.logo{
+  font-size:24px;
+  font-weight:600;
+  color:#36ffe2;
+  letter-spacing:1px;
+}
+
+/* NAV LINKS */
+.nav-links{
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a{
+  color:#bbb;
+  text-decoration:none;
+  font-size:15px;
+  position:relative;
+  transition:0.3s;
+}
+
+/* hover glow */
+.nav-links a:hover{
+  color:#36ffe2;
+}
+
+/* underline animation */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0%;
+  height:2px;
+  background:#36ffe2;
+  transition:0.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* TITLES */
+
+.title{
+color:#36ffe2;
+margin-bottom:5px;
+}
+
+.subtitle{
+color:#aaa;
+margin-bottom:40px;
+}
+
+
+/* UPLOAD */
+
+.upload-section{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.upload-box{
+background:#111;
+border:2px dashed #333;
+padding:25px;
+border-radius:12px;
+width:280px;
+transition:.35s;
+}
+
+.upload-box:hover{
+border-color:#36ffe2;
+transform:translateY(-6px);
+box-shadow:0 0 15px rgba(0,255,195,.4);
+}
+
+
+/* WAVEFORM */
+
+.wave-container{
+max-width:900px;
+margin:40px auto;
+background:#111;
+border-radius:10px;
+padding:10px;
+}
+
+#waveCanvas{
+width:100%;
+height:220px;
+background:#0b0b0b;
+border-radius:10px;
+}
+
+
+/* CAPACITY BARS */
+
+.capacity-container{
+max-width:700px;
+margin:30px auto;
+}
+
+.capacity-row{
+display:flex;
+align-items:center;
+margin-bottom:20px;
+gap:20px;
+}
+
+.capacity-row span{
+width:150px;
+text-align:left;
+}
+
+.bar{
+flex:1;
+height:16px;
+background:#222;
+border-radius:10px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+width:0%;
+transition:0.6s;
+}
+
+.audioBar{background:#36ffe2;}
+.imageBar{background:#ff9f43;}
+.textBar{background:#4cd137;}
+
+
+/* METRICS */
+
+.metrics{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.metric-card{
+background:#111;
+padding:25px;
+border-radius:12px;
+width:220px;
+transition:.3s;
+}
+
+.metric-card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 15px rgba(0,255,195,.4);
+}
+
+.metric-card h3{
+color:#36ffe2;
+}
+
+.metric-card p{
+color:#ccc;
+}
+
+
+/* ALERT */
+
+.alert{
+margin-top:30px;
+color:#ff4d4d;
+font-size:16px;
+}
+.highlight{
+border:1px solid #36ffe2;
+box-shadow:0 0 20px rgba(54,255,226,0.3);
+}
+
+/* smooth bars */
+.fill{
+height:100%;
+width:0%;
+transition:width 0.8s ease;
+}
+
+/* navbar polish */
+/* .navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 60px;
+background:rgba(0,0,0,0.85);
+backdrop-filter:blur(8px);
+border-bottom:1px solid #222;
+z-index:1000;
+} */
+
+/* hover glow */
+.upload-box:hover{
+border-color:#36ffe2;
+transform:translateY(-6px);
+box-shadow:0 0 20px rgba(0,255,195,.5);
+}
+
+/* waveform smoother */
+#waveCanvas{
+width:100%;
+height:220px;
+background:#0b0b0b;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,255,195,0.1);
+}
+.calc-live{
+margin-top:15px;
+background:#0e0e0e;
+padding:15px;
+border-radius:8px;
+color:#ccc;
+font-family:monospace;
+min-height:80px;
+border:1px solid #222;
+}
+
+#textInput{
+width:100%;
+margin-top:15px;
+padding:12px;
+background:#111;
+border:1px solid #333;
+border-radius:8px;
+color:white;
+resize:none;
+}
+
+.final-box{
+margin-top:15px;
+background:#111;
+padding:15px;
+border-radius:8px;
+color:#36ffe2;
+}
